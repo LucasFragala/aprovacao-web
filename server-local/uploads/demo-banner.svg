@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+      <defs>
+        <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#152840"/>
+          <stop offset="60%" stop-color="#1D3A5E"/>
+          <stop offset="100%" stop-color="#3282D8"/>
+        </linearGradient>
+      </defs>
+      <rect width="1600" height="420" fill="url(#b)"/>
+      <circle cx="1320" cy="80" r="240" fill="#73B7FF" fill-opacity="0.14"/>
+      <circle cx="240" cy="390" r="220" fill="#FAF9F6" fill-opacity="0.06"/>
+      <path d="M0 300 C 420 220, 960 390, 1600 240" fill="none" stroke="#73B7FF" stroke-opacity="0.32" stroke-width="2"/>
+      <text x="96" y="164" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="6" fill="#8DC6FF">CLÍNICA ADEIFA · PSICOLOGIA E BEM-ESTAR</text>
+      <text x="96" y="252" font-family="Georgia, serif" font-size="84" font-weight="600" fill="#FAF9F6">Alexsandra Clemente</text>
+      <text x="96" y="314" font-family="Arial, sans-serif" font-size="26" fill="#D5E5F6">Aprovação de Conteúdo · Instagram</text>
+    </svg>

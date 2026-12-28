@@ -1,0 +1,55 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Preserva o header Authorization em ambientes Apache CGI/FastCGI (HostGator cPanel)
+  RewriteCond %{HTTP:Authorization} .
+  RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+  # Bloqueia acesso HTTP direto a arquivos internos da API
+  RewriteRule ^api/(config|config\.example|db)\.php$ - [F,L]
+
+  # Permite acesso estático direto aos arquivos em /uploads/ sem cair na SPA
+  RewriteRule ^uploads/ - [L]
+
+  # Direciona todas as chamadas /api/* para o roteador REST /api/index.php
+  RewriteCond %{REQUEST_URI} !^/api/index\.php$
+  RewriteRule ^api(/.*)?$ /api/index.php [QSA,L]
+
+  # Fallback da SPA React: rotas que não são arquivos nem diretórios vão para index.html
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ /index.html [L]
+</IfModule>
+
+# Bloqueia acesso direto a arquivos sensíveis se alguém tentar acessá-los fora do rewrite
+<FilesMatch "^(schema\.sql|README-HOSTGATOR\.md|\.env)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# =============================================================================
+# Limites de upload de vídeos/imagens (HostGator)
+# IMPORTANTE: Na maioria dos planos HostGator (suPHP / PHP-FPM / MultiPHP),
+# diretivas php_value no .htaccess causam erro 500. Por isso ficam comentadas.
+# Ajuste os valores abaixo pelo cPanel -> "Editor INI MultiPHP":
+#
+#   upload_max_filesize = 128M
+#   post_max_size = 128M
+#   max_execution_time = 180
+#   max_input_time = 180
+#   memory_limit = 256M
+#
+# Caso o servidor use mod_php clássico, você pode descomentar as linhas abaixo:
+# php_value upload_max_filesize 128M
+# php_value post_max_size 128M
+# php_value max_execution_time 180
+# php_value memory_limit 256M
+# =============================================================================

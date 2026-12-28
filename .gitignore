@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+deploy-hostgator/api/config.php
+
+# Generated static demo assets (recreated on build:pages from server-local)
+public/demo-db.json
+public/uploads/
+
+# Keep only clean demo + January 2027 uploads in git (exclude heavy local test videos/temp files)
+server-local/uploads/*
+!server-local/uploads/demo-*.svg
+!server-local/uploads/jan2027-*.png

@@ -1,0 +1,853 @@
+{
+    "adminPassword":  "admin123",
+    "sessions":  {
+
+                 },
+    "clients":  [
+                    {
+                        "id":  "cli_demo_alexsandra",
+                        "name":  "Alexsandra Clemente · Psicóloga",
+                        "slug":  "alexsandra-psicologa",
+                        "token":  "demo2026token",
+                        "instagramHandle":  "alexsandraclemente.psi",
+                        "displayName":  "Alexsandra Clemente | Psicóloga",
+                        "businessCategory":  "Saúde / Psicologia",
+                        "bio":  "Psicoterapia Presencial e Online\nAcolhimento, escuta ativa e saúde emocional.\nAraraquara - SP · Clínica Adeifa",
+                        "bioLink":  "wa.me/5516988154180",
+                        "avatarUrl":  "/uploads/demo-avatar.svg",
+                        "bannerUrl":  "/uploads/demo-banner.svg",
+                        "accentColor":  "#3282D8",
+                        "highlights":  [
+                                           {
+                                               "id":  "h1",
+                                               "label":  "Sobre mim",
+                                               "bgColor":  "#E5EFFA"
+                                           },
+                                           {
+                                               "id":  "h2",
+                                               "label":  "Terapia",
+                                               "bgColor":  "#152840"
+                                           },
+                                           {
+                                               "id":  "h3",
+                                               "label":  "Consultório",
+                                               "bgColor":  "#3282D8"
+                                           },
+                                           {
+                                               "id":  "h4",
+                                               "label":  "Agendar",
+                                               "bgColor":  "#DCE8F7"
+                                           }
+                                       ],
+                        "notes":  "Cliente demo inicial. Você pode editar ou cadastrar novos clientes livremente.",
+                        "createdAt":  "2026-12-07T23:34:29.497Z",
+                        "brandIdentityEnabled":  false,
+                        "brandIdentity":  {
+                                              "primaryColor":  "#152840",
+                                              "surfaceColor":  "#FAF9F6",
+                                              "accentColor":  "#3282D8",
+                                              "darkBgColor":  "#0E1C2F",
+                                              "agencyCredit":  "Apresentação de Identidade de Marca",
+                                              "kicker":  "Apresentação de Identidade Visual · Araraquara, SP",
+                                              "heroLogoUrl":  "/uploads/demo-avatar.svg",
+                                              "tagline":  "“Cuidar da mente é o primeiro passo para viver melhor.”",
+                                              "coverSubtitle":  "Identidade Visual · Sistema Gráfico · Paleta · Tipografia · Presença Digital",
+                                              "coverPhotoUrl":  "/uploads/demo-banner.svg",
+                                              "coverPhotoCaption":  "Clínica Adeifa · Psicologia e Bem-Estar · Araraquara - SP",
+                                              "conceptTitle":  "Calma Editorial \u0026 Autoridade Acolhedora",
+                                              "conceptSubtitle":  "Uma identidade minimalista que traduz segurança emocional, escuta qualificada e elegância discreta em cada ponto de contato.",
+                                              "conceptStory":  "A identidade de Alexsandra Clemente substitui o excesso de ruído visual por respiro, tipografia editorial de alto contraste e um azul assinatura sereno. O resultado comunica acolhimento humano com firmeza profissional — tanto no consultório quanto no Instagram.",
+                                              "pillars":  [
+                                                              {
+                                                                  "id":  "p1",
+                                                                  "numeral":  "I",
+                                                                  "title":  "Acolhimento Seguro",
+                                                                  "description":  "Base porcelana quente que transmite calma, luz natural e espaço de escuta sem frieza clínica."
+                                                              },
+                                                              {
+                                                                  "id":  "p2",
+                                                                  "numeral":  "II",
+                                                                  "title":  "Autoridade Serena",
+                                                                  "description":  "Azul-marinho profundo e linhas arquitetônicas finas que elevam o posicionamento profissional."
+                                                              },
+                                                              {
+                                                                  "id":  "p3",
+                                                                  "numeral":  "III",
+                                                                  "title":  "Assinatura Memorável",
+                                                                  "description":  "O monograma Ψ+A e o azul #3282D8 criam unidade imediata entre feed, carrosséis, reels e papelaria."
+                                                              }
+                                                          ],
+                                              "manifestoImageUrl":  "/uploads/demo-carousel-1.svg",
+                                              "manifestoQuote":  "“Você não precisa passar por tudo isso sozinha. Estou aqui para caminhar com você.”",
+                                              "brandSystemTitle":  "Monograma \u0026 Aplicações Cromáticas",
+                                              "brandSystemSubtitle":  "O símbolo Ψ+A une o ícone clássico da psicologia à inicial da marca, com versões previstas para fundos claros, escuros e assinatura.",
+                                              "logoVariants":  [
+                                                                   {
+                                                                       "id":  "lv1",
+                                                                       "name":  "Porcelana Quente",
+                                                                       "role":  "Principal · Feed \u0026 Papelaria",
+                                                                       "bgColor":  "#FAF9F6",
+                                                                       "imageUrl":  "/uploads/demo-avatar.svg"
+                                                                   },
+                                                                   {
+                                                                       "id":  "lv2",
+                                                                       "name":  "Azul-Marinho Editorial",
+                                                                       "role":  "Posts Dark \u0026 Destaques",
+                                                                       "bgColor":  "#152840",
+                                                                       "imageUrl":  "/uploads/demo-avatar.svg"
+                                                                   },
+                                                                   {
+                                                                       "id":  "lv3",
+                                                                       "name":  "Azul Assinatura",
+                                                                       "role":  "Selos, CTAs \u0026 Campanhas",
+                                                                       "bgColor":  "#3282D8",
+                                                                       "imageUrl":  "/uploads/demo-avatar.svg"
+                                                                   }
+                                                               ],
+                                              "paletteTitle":  "Cores de Calma, Confiança \u0026 Presença",
+                                              "paletteSubtitle":  "Clique em qualquer swatch para copiar o código HEX oficial da marca.",
+                                              "swatches":  [
+                                                               {
+                                                                   "id":  "sw1",
+                                                                   "name":  "Porcelana Quente",
+                                                                   "hex":  "#FAF9F6",
+                                                                   "role":  "Fundo principal, leveza visual e respiro editorial",
+                                                                   "proportionPct":  48
+                                                               },
+                                                               {
+                                                                   "id":  "sw2",
+                                                                   "name":  "Azul-Marinho Profundo",
+                                                                   "hex":  "#152840",
+                                                                   "role":  "Leitura principal, títulos e contraste de autoridade",
+                                                                   "proportionPct":  28
+                                                               },
+                                                               {
+                                                                   "id":  "sw3",
+                                                                   "name":  "Azul Assinatura",
+                                                                   "hex":  "#3282D8",
+                                                                   "role":  "Monograma, ênfases em itálico, ícones e botões de agendamento",
+                                                                   "proportionPct":  16
+                                                               },
+                                                               {
+                                                                   "id":  "sw4",
+                                                                   "name":  "Névoa Celeste",
+                                                                   "hex":  "#E6F0FA",
+                                                                   "role":  "Arcos arquitetônicos e camadas sutis de fundo",
+                                                                   "proportionPct":  8
+                                                               }
+                                                           ],
+                                              "typoTitle":  "Diálogo entre Poesia \u0026 Clareza",
+                                              "typoSubtitle":  "A serifa editorial Cormorant Garamond traz sensibilidade artística, enquanto a Plus Jakarta Sans garante leitura impecável em telas móveis.",
+                                              "displayFontName":  "Cormorant Garamond",
+                                              "displayFontRole":  "Display, Manchetes \u0026 Assinatura",
+                                              "displayFontSample":  "Invista na sua saúde mental.",
+                                              "displayFontNotes":  "Aplicada em títulos de impacto e frases emocionais, alternando peso Regular no marinho e SemiBold Italic no azul assinatura.",
+                                              "bodyFontName":  "Plus Jakarta Sans",
+                                              "bodyFontRole":  "Micro-títulos, Legendas \u0026 Contatos",
+                                              "bodyFontSample":  "Atendimento presencial na Clínica Adeifa (Araraquara - SP) e online. Agende sua consulta pelo WhatsApp (16) 98815-4180.",
+                                              "bodyFontNotes":  "Usada com tracking aberto em caixa alta para categorias/etiquetas e em pesos Medium/SemiBold para máxima legibilidade no celular.",
+                                              "galleryTitle":  "Aplicações da Identidade",
+                                              "gallerySubtitle":  "Desdobramentos editoriais aplicados em peças reais da marca. Clique em qualquer arte para ampliar.",
+                                              "galleryItems":  [
+                                                                   {
+                                                                       "id":  "g1",
+                                                                       "title":  "Post Institucional · Porcelana Editorial",
+                                                                       "caption":  "Composição assimétrica com arco arquitetônico e bloco unificado de agendamento.",
+                                                                       "imageUrl":  "/uploads/demo-feed-1.svg"
+                                                                   },
+                                                                   {
+                                                                       "id":  "g2",
+                                                                       "title":  "Post Reflexivo · Saúde Emocional",
+                                                                       "caption":  "Tipografia centralizada com ênfase poética em azul assinatura.",
+                                                                       "imageUrl":  "/uploads/demo-feed-2.svg"
+                                                                   },
+                                                                   {
+                                                                       "id":  "g3",
+                                                                       "title":  "Variação Editorial Dark · Ritmo de Grade",
+                                                                       "caption":  "Inversão controlada da paleta para dar contraste ao grid do Instagram.",
+                                                                       "imageUrl":  "/uploads/demo-carousel-1.svg"
+                                                                   }
+                                                               ],
+                                              "digitalTitle":  "Presença Digital \u0026 Mockup do Instagram ao Vivo",
+                                              "digitalSubtitle":  "O pop-up abaixo sincroniza automaticamente com todas as publicações preenchidas na campanha do mês — clique para navegar pela grade, reels e stories.",
+                                              "closingQuote":  "“Sua saúde mental importa.”",
+                                              "closingAddress":  "Av. Prof. Jorge Corrêa, 1691 · São Geraldo · Araraquara - SP",
+                                              "closingContact":  "WhatsApp (16) 98815-4180 · @alexsandraclemente.psi"
+                                          }
+                    }
+                ],
+    "campaigns":  [
+                      {
+                          "id":  "cmp_3d59121ba1",
+                          "clientId":  "cli_demo_alexsandra",
+                          "title":  "Janeiro 2027",
+                          "subtitle":  "Aprovação do grid de janeiro",
+                          "description":  "Planejamento de Janeiro com 3 publicações por semana (Feed + Stories). Revise cada peça abaixo para aprovar ou solicitar ajustes.",
+                          "active":  true,
+                          "createdAt":  "2026-12-28T15:34:15.504Z"
+                      },
+                      {
+                          "id":  "cmp_demo_dez2026",
+                          "clientId":  "cli_demo_alexsandra",
+                          "title":  "Dezembro 2026",
+                          "subtitle":  "Aprovação do grid de dezembro",
+                          "description":  "Veja as publicações, carrosséis, reels e stories exatamente como vão aparecer no perfil e decida cada peça: Aprovar, Pedir ajustes (com texto e imagem de referência) ou Reprovar.",
+                          "active":  false,
+                          "createdAt":  "2026-12-07T23:34:29.497Z"
+                      }
+                  ],
+    "posts":  [
+                  {
+                      "id":  "post_d7b9a8d33d",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "feed",
+                      "title":  "01 · Bem Mais Precioso (Saúde Mental)",
+                      "category":  "AUTOCUIDADO",
+                      "caption":  "Comece o ano cuidando do seu bem mais precioso: a sua saúde mental.\n\nA psicoterapia é um espaço seguro de escuta, acolhimento e clareza para caminhar com mais leveza em 2027.\n\nAgende sua consulta pelo WhatsApp (16) 98815-4180.\nClínica Adeifa · Av. Prof. Jorge Corrêa, 1691 · Araraquara - SP",
+                      "scheduledDate":  "2027-01-04",
+                      "scheduledTime":  "18:00",
+                      "status":  "approved",
+                      "publishStatus":  "scheduled",
+                      "gridOrder":  1,
+                      "media":  [
+                                    {
+                                        "id":  "fb0d4fb8-e2ea-4071-b476-3fbb43f01904",
+                                        "url":  "/uploads/jan2027-feed-01.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+                                       {
+                                           "id":  "95159f14-f5f5-47d4-8e03-6e4f16476f0f",
+                                           "postId":  "post_d7b9a8d33d",
+                                           "authorName":  "Alexsandra Clemente",
+                                           "authorRole":  "client",
+                                           "action":  "approved",
+                                           "text":  "Ficou lindo demais! Adorei a paleta azul-marinho e o destaque do WhatsApp. Pode agendar!",
+                                           "attachments":  [
+
+                                                           ],
+                                           "createdAt":  "2026-12-28T15:34:15.634Z"
+                                       }
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.522Z",
+                      "updatedAt":  "2026-12-28T15:34:15.779Z"
+                  },
+                  {
+                      "id":  "post_88fd88a420",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "feed",
+                      "title":  "02 · Ansiedade (Inspiracional)",
+                      "category":  "SAÚDE EMOCIONAL",
+                      "caption":  "A ansiedade nem sempre aparece como agitação. Muitas vezes, ela se manifesta no cansaço constante e na dificuldade de desacelerar a mente.\n\nVocê não precisa carregar tudo sozinha. Respire, acolha o que sente e permita-se pedir ajuda.\n\nAlexsandra Clemente · Psicóloga",
+                      "scheduledDate":  "2027-01-06",
+                      "scheduledTime":  "18:00",
+                      "status":  "approved",
+                      "publishStatus":  "scheduled",
+                      "gridOrder":  2,
+                      "media":  [
+                                    {
+                                        "id":  "f03f58c9-202e-46a7-8f39-4b3b4705040a",
+                                        "url":  "/uploads/jan2027-feed-02.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+                                       {
+                                           "id":  "1e3b369f-2ec4-4a54-a8e8-9d581df6feff",
+                                           "postId":  "post_88fd88a420",
+                                           "authorName":  "Alexsandra Clemente",
+                                           "authorRole":  "client",
+                                           "action":  "approved",
+                                           "text":  "Amei a delicadeza da foto do barco de papel, transmite muita calma.",
+                                           "attachments":  [
+
+                                                           ],
+                                           "createdAt":  "2026-12-28T15:34:15.685Z"
+                                       }
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.533Z",
+                      "updatedAt":  "2026-12-28T15:34:15.789Z"
+                  },
+                  {
+                      "id":  "post_f185165e3a",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "feed",
+                      "title":  "03 · Invista na sua Saúde Mental",
+                      "category":  "CLÍNICA ADEIFA",
+                      "caption":  "Investir na sua saúde mental é investir na forma como você se relaciona consigo mesma e com o mundo.\n\nAtendimento presencial na Clínica Adeifa (Araraquara - SP) e online para todo o Brasil.\n\nChame no WhatsApp (16) 98815-4180 para conhecer os horários disponíveis.",
+                      "scheduledDate":  "2027-01-08",
+                      "scheduledTime":  "18:00",
+                      "status":  "approved",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  3,
+                      "media":  [
+                                    {
+                                        "id":  "040d0ffc-3638-4c9b-9f3f-f32da58bcaff",
+                                        "url":  "/uploads/jan2027-feed-03.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+                                       {
+                                           "id":  "44cda64f-b412-4ed8-a4ad-0699d1f9416e",
+                                           "postId":  "post_f185165e3a",
+                                           "authorName":  "Alexsandra Clemente",
+                                           "authorRole":  "client",
+                                           "action":  "approved",
+                                           "text":  "Muito elegante, aprovado para sexta!",
+                                           "attachments":  [
+
+                                                           ],
+                                           "createdAt":  "2026-12-28T15:34:15.723Z"
+                                       }
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.539Z",
+                      "updatedAt":  "2026-12-28T15:34:15.723Z"
+                  },
+                  {
+                      "id":  "post_c80445793e",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "feed",
+                      "title":  "04 · Mudança e Novos Caminhos",
+                      "category":  "REFLEXÃO",
+                      "caption":  "Todo novo caminho começa com a coragem de olhar para dentro com gentileza.\n\nMudar padrões antigos leva tempo — e fazer esse percurso acompanhada torna o processo muito mais seguro e possível.\n\nQual pequeno passo você quer dar por você nesta semana?",
+                      "scheduledDate":  "2027-01-11",
+                      "scheduledTime":  "18:00",
+                      "status":  "approved",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  4,
+                      "media":  [
+                                    {
+                                        "id":  "26a90e6f-470d-4e0e-b8f6-6f23ae49388c",
+                                        "url":  "/uploads/jan2027-feed-04.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+                                       {
+                                           "id":  "2de89288-5ac9-488f-9c45-621fbdec59d2",
+                                           "postId":  "post_c80445793e",
+                                           "authorName":  "Alexsandra Clemente",
+                                           "authorRole":  "client",
+                                           "action":  "approved",
+                                           "text":  "Adorei a frase e a luz da janela. Pode manter assim!",
+                                           "attachments":  [
+
+                                                           ],
+                                           "createdAt":  "2026-12-28T15:34:15.760Z"
+                                       }
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.545Z",
+                      "updatedAt":  "2026-12-28T15:34:15.760Z"
+                  },
+                  {
+                      "id":  "post_28b4604bba",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "feed",
+                      "title":  "05 · Cuidar da Mente · Atendimento",
+                      "category":  "ATENDIMENTO",
+                      "caption":  "Cuidar da mente não é luxo, é prioridade.\n\nNa terapia, construímos ferramentas práticas para lidar com emoções difíceis, fortalecer sua autoestima e resgatar seu equilíbrio no dia a dia.\n\nAgende sua sessão pelo link na bio ou WhatsApp (16) 98815-4180.",
+                      "scheduledDate":  "2027-01-13",
+                      "scheduledTime":  "18:00",
+                      "status":  "changes_requested",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  5,
+                      "media":  [
+                                    {
+                                        "id":  "a0775b9b-45ef-4e28-8154-2922f377595d",
+                                        "url":  "/uploads/jan2027-feed-05.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+                                       {
+                                           "id":  "41b24edd-6fe2-4f74-bc2c-db0246114951",
+                                           "postId":  "post_28b4604bba",
+                                           "authorName":  "Alexsandra Clemente",
+                                           "authorRole":  "client",
+                                           "action":  "changes_requested",
+                                           "text":  "Adorei a foto, mas podemos aumentar um pouquinho a fonte de \u0027Atendimento presencial e online\u0027 para facilitar a leitura no celular? E trocar \u0027Agende\u0027 por \u0027Agende sua sessão\u0027.",
+                                           "attachments":  [
+
+                                                           ],
+                                           "createdAt":  "2026-12-28T15:34:15.765Z"
+                                       }
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.552Z",
+                      "updatedAt":  "2026-12-28T15:34:15.765Z"
+                  },
+                  {
+                      "id":  "post_dc29ea3c81",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "feed",
+                      "title":  "06 · Caminhos de Recuperação",
+                      "category":  "BEM-ESTAR",
+                      "caption":  "Mesmo depois de fases difíceis, sempre existe um caminho de reconstrução.\n\nRespeite o seu ritmo. Cada passo consciente conta na direção de uma vida mais leve e alinhada com quem você é.\n\nAlexsandra Clemente · Psicóloga",
+                      "scheduledDate":  "2027-01-15",
+                      "scheduledTime":  "18:00",
+                      "status":  "pending",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  6,
+                      "media":  [
+                                    {
+                                        "id":  "28bc1711-4ceb-4bd7-8ec8-a6968867dd04",
+                                        "url":  "/uploads/jan2027-feed-06.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.558Z",
+                      "updatedAt":  "2026-12-28T15:34:15.558Z"
+                  },
+                  {
+                      "id":  "post_2c183456e8",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "feed",
+                      "title":  "07 · Agenda Aberta · Reserve um Tempo",
+                      "category":  "AGENDAMENTO",
+                      "caption":  "Agenda aberta para novos atendimentos em janeiro.\n\nReserve um tempo na sua semana para cuidar das suas emoções com escuta qualificada e acolhedora.\n\nEntre em contato pelo WhatsApp (16) 98815-4180 e agende seu horário.",
+                      "scheduledDate":  "2027-01-18",
+                      "scheduledTime":  "18:00",
+                      "status":  "changes_requested",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  7,
+                      "media":  [
+                                    {
+                                        "id":  "d5cc12d3-4563-4cf8-8a4b-a9f95631fba9",
+                                        "url":  "/uploads/jan2027-feed-07.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+                                       {
+                                           "id":  "f4412837-5970-4dd2-a4e2-6e8ba27c795b",
+                                           "postId":  "post_2c183456e8",
+                                           "authorName":  "Alexsandra Clemente",
+                                           "authorRole":  "client",
+                                           "action":  "changes_requested",
+                                           "text":  "A foto com blusa amarela ficou ótima! Só gostaria de acrescentar na legenda que também atendemos por reembolso de convênio e colocar o endereço completo da Clínica Adeifa no final.",
+                                           "attachments":  [
+
+                                                           ],
+                                           "createdAt":  "2026-12-28T15:34:15.774Z"
+                                       }
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.564Z",
+                      "updatedAt":  "2026-12-28T15:34:15.774Z"
+                  },
+                  {
+                      "id":  "post_456bc015dd",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "feed",
+                      "title":  "08 · Compreender e Transformar Emoções",
+                      "category":  "PSICOTERAPIA",
+                      "caption":  "Compreender o que você sente é o primeiro passo para transformar a maneira como você reage aos desafios.\n\nNa psicoterapia, aprendemos a nomear emoções, reconhecer gatilhos e construir respostas mais saudáveis.\n\nSalve este post para reler quando precisar.",
+                      "scheduledDate":  "2027-01-20",
+                      "scheduledTime":  "18:00",
+                      "status":  "pending",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  8,
+                      "media":  [
+                                    {
+                                        "id":  "15699c72-90ec-4ca7-9195-4c0f482af7b5",
+                                        "url":  "/uploads/jan2027-feed-08.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.570Z",
+                      "updatedAt":  "2026-12-28T15:34:15.570Z"
+                  },
+                  {
+                      "id":  "post_915ce57cc8",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "feed",
+                      "title":  "09 · Atendimento TCC Presencial e Online",
+                      "category":  "TCC",
+                      "caption":  "Atendimento em Terapia Cognitivo-Comportamental (TCC), nas modalidades presencial e online.\n\nA TCC é uma abordagem prática, estruturada e baseada em evidências, focada em ajudar você a identificar padrões e conquistar bem-estar emocional.\n\nClínica Adeifa · Araraquara - SP · WhatsApp (16) 98815-4180.",
+                      "scheduledDate":  "2027-01-22",
+                      "scheduledTime":  "18:00",
+                      "status":  "pending",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  9,
+                      "media":  [
+                                    {
+                                        "id":  "d6d028f2-9989-4e0d-890e-c4dff93c8c63",
+                                        "url":  "/uploads/jan2027-feed-09.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.576Z",
+                      "updatedAt":  "2026-12-28T15:34:15.576Z"
+                  },
+                  {
+                      "id":  "post_14c9c31347",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "story",
+                      "title":  "Story 01 · Bem Mais Precioso",
+                      "category":  "STORY · AUTOCUIDADO",
+                      "caption":  "Sticker de link para WhatsApp: Agendar consulta.",
+                      "scheduledDate":  "2027-01-04",
+                      "scheduledTime":  "11:30",
+                      "status":  "approved",
+                      "publishStatus":  "scheduled",
+                      "gridOrder":  10,
+                      "media":  [
+                                    {
+                                        "id":  "b761458a-d8d4-4d5a-97e4-d17d9d83168c",
+                                        "url":  "/uploads/jan2027-story-01.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+                                       {
+                                           "id":  "e18d1bb7-b5b2-4f2c-9029-d055bb2125a0",
+                                           "postId":  "post_14c9c31347",
+                                           "authorName":  "Alexsandra Clemente",
+                                           "authorRole":  "client",
+                                           "action":  "approved",
+                                           "text":  "Perfeito para abrir o mês!",
+                                           "attachments":  [
+
+                                                           ],
+                                           "createdAt":  "2026-12-28T15:34:15.676Z"
+                                       }
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.581Z",
+                      "updatedAt":  "2026-12-28T15:34:15.785Z"
+                  },
+                  {
+                      "id":  "post_17aaf8af69",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "story",
+                      "title":  "Story 02 · Ansiedade",
+                      "category":  "STORY · REFLEXÃO",
+                      "caption":  "Story complementar ao post de quarta sobre ansiedade.",
+                      "scheduledDate":  "2027-01-06",
+                      "scheduledTime":  "11:30",
+                      "status":  "approved",
+                      "publishStatus":  "scheduled",
+                      "gridOrder":  11,
+                      "media":  [
+                                    {
+                                        "id":  "4103051f-7e9f-4b70-918e-94cb6b4b7fce",
+                                        "url":  "/uploads/jan2027-story-02.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+                                       {
+                                           "id":  "e0258f18-3a4d-400f-b890-542c5d3cdf61",
+                                           "postId":  "post_17aaf8af69",
+                                           "authorName":  "Alexsandra Clemente",
+                                           "authorRole":  "client",
+                                           "action":  "approved",
+                                           "text":  "Aprovado!",
+                                           "attachments":  [
+
+                                                           ],
+                                           "createdAt":  "2026-12-28T15:34:15.690Z"
+                                       }
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.586Z",
+                      "updatedAt":  "2026-12-28T15:34:15.795Z"
+                  },
+                  {
+                      "id":  "post_0cefa9b6ff",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "story",
+                      "title":  "Story 03 · Invista na sua Saúde Mental",
+                      "category":  "STORY · CLÍNICA",
+                      "caption":  "Sticker de link para WhatsApp + localização Clínica Adeifa.",
+                      "scheduledDate":  "2027-01-08",
+                      "scheduledTime":  "11:30",
+                      "status":  "approved",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  12,
+                      "media":  [
+                                    {
+                                        "id":  "426f3a78-de93-41ed-b616-990c71090d48",
+                                        "url":  "/uploads/jan2027-story-03.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+                                       {
+                                           "id":  "f93b1187-b33a-4ec6-b03e-0dba29108410",
+                                           "postId":  "post_0cefa9b6ff",
+                                           "authorName":  "Alexsandra Clemente",
+                                           "authorRole":  "client",
+                                           "action":  "approved",
+                                           "text":  "Aprovado!",
+                                           "attachments":  [
+
+                                                           ],
+                                           "createdAt":  "2026-12-28T15:34:15.747Z"
+                                       }
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.591Z",
+                      "updatedAt":  "2026-12-28T15:34:15.747Z"
+                  },
+                  {
+                      "id":  "post_eb970fae14",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "story",
+                      "title":  "Story 04 · Mudança e Novos Caminhos",
+                      "category":  "STORY · REFLEXÃO",
+                      "caption":  "Story inspiracional de abertura da semana 2.",
+                      "scheduledDate":  "2027-01-11",
+                      "scheduledTime":  "11:30",
+                      "status":  "pending",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  13,
+                      "media":  [
+                                    {
+                                        "id":  "a6512e90-33c3-4163-aa26-a78d2db10173",
+                                        "url":  "/uploads/jan2027-story-04.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.595Z",
+                      "updatedAt":  "2026-12-28T15:34:15.595Z"
+                  },
+                  {
+                      "id":  "post_d5ab420b71",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "story",
+                      "title":  "Story 05 · Cuidar da Mente",
+                      "category":  "STORY · ATENDIMENTO",
+                      "caption":  "Chamada direta para agendamento presencial e online.",
+                      "scheduledDate":  "2027-01-13",
+                      "scheduledTime":  "11:30",
+                      "status":  "changes_requested",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  14,
+                      "media":  [
+                                    {
+                                        "id":  "ec4d3f39-0480-4443-a72a-41999764872b",
+                                        "url":  "/uploads/jan2027-story-05.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+                                       {
+                                           "id":  "58d0fb3b-c131-40b2-8116-80127f521d58",
+                                           "postId":  "post_d5ab420b71",
+                                           "authorName":  "Alexsandra Clemente",
+                                           "authorRole":  "client",
+                                           "action":  "changes_requested",
+                                           "text":  "Podemos subir um pouco o bloco do WhatsApp nesse story para não ficar perto da barra de resposta do Instagram?",
+                                           "attachments":  [
+
+                                                           ],
+                                           "createdAt":  "2026-12-28T15:34:15.770Z"
+                                       }
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.600Z",
+                      "updatedAt":  "2026-12-28T15:34:15.770Z"
+                  },
+                  {
+                      "id":  "post_869a031450",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "story",
+                      "title":  "Story 06 · Caminhos de Recuperação",
+                      "category":  "STORY · BEM-ESTAR",
+                      "caption":  "Story de sexta reforçando acolhimento e escuta.",
+                      "scheduledDate":  "2027-01-15",
+                      "scheduledTime":  "11:30",
+                      "status":  "pending",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  15,
+                      "media":  [
+                                    {
+                                        "id":  "af3a4e01-d916-4624-9505-e433e33cb125",
+                                        "url":  "/uploads/jan2027-story-06.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.605Z",
+                      "updatedAt":  "2026-12-28T15:34:15.605Z"
+                  },
+                  {
+                      "id":  "post_2c31e92e3e",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "story",
+                      "title":  "Story 07 · Agenda Aberta",
+                      "category":  "STORY · AGENDAMENTO",
+                      "caption":  "Divulgação de agenda aberta com link direto do WhatsApp.",
+                      "scheduledDate":  "2027-01-18",
+                      "scheduledTime":  "11:30",
+                      "status":  "pending",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  16,
+                      "media":  [
+                                    {
+                                        "id":  "0306b600-6cb0-476b-963f-b7e513fc2ec3",
+                                        "url":  "/uploads/jan2027-story-07.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.610Z",
+                      "updatedAt":  "2026-12-28T15:34:15.610Z"
+                  },
+                  {
+                      "id":  "post_a0174a7c9b",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "story",
+                      "title":  "Story 08 · Compreender Emoções",
+                      "category":  "STORY · PSICOTERAPIA",
+                      "caption":  "Story educativo acompanhando o post da semana 3.",
+                      "scheduledDate":  "2027-01-20",
+                      "scheduledTime":  "11:30",
+                      "status":  "pending",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  17,
+                      "media":  [
+                                    {
+                                        "id":  "e280707d-f8ed-4b3b-82ec-c9ce15da7526",
+                                        "url":  "/uploads/jan2027-story-08.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.616Z",
+                      "updatedAt":  "2026-12-28T15:34:15.616Z"
+                  },
+                  {
+                      "id":  "post_90fd09bb3c",
+                      "campaignId":  "cmp_3d59121ba1",
+                      "clientId":  "cli_demo_alexsandra",
+                      "format":  "story",
+                      "title":  "Story 09 · Atendimento TCC",
+                      "category":  "STORY · TCC",
+                      "caption":  "Story de encerramento do grid de janeiro · Presencial e Online.",
+                      "scheduledDate":  "2027-01-22",
+                      "scheduledTime":  "11:30",
+                      "status":  "pending",
+                      "publishStatus":  "not_scheduled",
+                      "gridOrder":  18,
+                      "media":  [
+                                    {
+                                        "id":  "0255e1da-6a9e-49bc-93bd-7cce907d102e",
+                                        "url":  "/uploads/jan2027-story-09.png",
+                                        "kind":  "image",
+                                        "sortOrder":  0
+                                    }
+                                ],
+                      "comments":  [
+
+                                   ],
+                      "createdAt":  "2026-12-28T15:34:15.621Z",
+                      "updatedAt":  "2026-12-28T15:34:15.621Z"
+                  }
+              ],
+    "creativeRequests":  [
+                             {
+                                 "id":  "req_d23e7a8c81",
+                                 "clientId":  "cli_demo_alexsandra",
+                                 "requesterName":  "Alexsandra Clemente",
+                                 "title":  "Aviso de novos horários noturnos online",
+                                 "format":  "story",
+                                 "quantity":  1,
+                                 "goal":  "outro",
+                                 "desiredDate":  "2027-01-25",
+                                 "priority":  "normal",
+                                 "headlineText":  "",
+                                 "briefingDetails":  "Abri 3 horários novos à noite (19h e 20h) exclusivamente para psicoterapia online às terças e quintas. Queria uma sequência curtinha de 2 stories avisando, com espaço para colocar o sticker de link do WhatsApp.",
+                                 "cta":  "",
+                                 "referenceLinks":  [
+
+                                                    ],
+                                 "attachments":  [
+
+                                                 ],
+                                 "status":  "in_production",
+                                 "adminNotes":  "Fazer 2 telas 9:16 no padrão azul-marinho #152840 com área livre para link sticker no terço inferior.",
+                                 "agencyResponse":  "Recebido, Ale! Já colocamos em produção seguindo a identidade de janeiro e enviamos para sua aprovação amanhã à tarde.",
+                                 "createdAt":  "2026-12-28T15:34:15.811Z",
+                                 "updatedAt":  "2026-12-28T15:34:15.817Z"
+                             },
+                             {
+                                 "id":  "req_5564228b1f",
+                                 "clientId":  "cli_demo_alexsandra",
+                                 "requesterName":  "Alexsandra Clemente",
+                                 "title":  "Campanha Janeiro Branco — 4 sinais para buscar terapia",
+                                 "format":  "carousel",
+                                 "quantity":  1,
+                                 "goal":  "outro",
+                                 "desiredDate":  "2027-01-16",
+                                 "priority":  "urgente",
+                                 "headlineText":  "",
+                                 "briefingDetails":  "Oi equipe! Queria um carrossel especial para o Janeiro Branco trazendo 4 sinais de que é hora de buscar psicoterapia: cansaço emocional constante, ansiedade travando a rotina, dificuldade de dizer não e noites mal dormidas. No último slide, um convite acolhedor para agendar pelo WhatsApp (16) 98815-4180 na Clínica Adeifa. Pode seguir o mesmo estilo elegante do grid de janeiro!",
+                                 "cta":  "",
+                                 "referenceLinks":  [
+                                                        "https://www.instagram.com/alexsandraclemente.psi"
+                                                    ],
+                                 "attachments":  [
+                                                     {
+                                                         "id":  "att_ref_1",
+                                                         "url":  "/uploads/jan2027-feed-02.png",
+                                                         "name":  "referencia-estilo-grid.png"
+                                                     }
+                                                 ],
+                                 "status":  "new",
+                                 "adminNotes":  "",
+                                 "agencyResponse":  "",
+                                 "createdAt":  "2026-12-28T15:34:15.804Z",
+                                 "updatedAt":  "2026-12-28T15:34:15.804Z"
+                             }
+                         ]
+}
